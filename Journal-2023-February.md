@@ -8,3 +8,5 @@
 - [Bio-Rad ](https://www.bio-rad.com/es-ar/product/powerpac-basic-power-supply?ID=bea5dea1-cef0-43ad-8af5-b2c0287f6e07), página oficial de una fuente para correr electrophoresis.
 
 - [Single Stranded DNA](https://en.wikipedia.org/wiki/Multicopy_single-stranded_DNA), _TODO: está muy bueno esto, investigar y simular._
+
+- [Lichens ](https://www.frontiersin.org/articles/10.3389/fmicb.2021.623839/full), articulo de frontiers, muy interesante.
