@@ -15,4 +15,4 @@
 
 - [Protocolo electrophoresis](https://engineering.virginia.edu/sites/default/files/common/faculty_groups/lazzara_group/protocols/DNA%20Gel%20Electrophoresis.pdf), tiene muy buenos comentarios. Estarían bueno complementar la wiki con esto.
 
-[Imaging Microplate 96 well](https://ecatalog.corning.com/life-sciences/b2c/US/en/Microplates/Assay-Microplates/96-Well-Microplates/Falcon®-96-well-Polystyrene-Microplates/p/353219). _Creo que es la usamos para el micro, estaría bueno tener un modelo 3D para diseñar adaptadores e imprimirlos en 3D_.
+- [Imaging Microplate 96 well](https://ecatalog.corning.com/life-sciences/b2c/US/en/Microplates/Assay-Microplates/96-Well-Microplates/Falcon®-96-well-Polystyrene-Microplates/p/353219). _Creo que es la usamos para el micro, estaría bueno tener un modelo 3D para diseñar adaptadores e imprimirlos en 3D_.
