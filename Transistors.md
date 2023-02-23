@@ -2,7 +2,7 @@
 
 O transistor de unión bipolar (?)
 
-[BC577](https://pdf1.alldatasheet.com/datasheet-pdf/view/16103/PHILIPS/BC557.html)
+[BC557](https://pdf1.alldatasheet.com/datasheet-pdf/view/16103/PHILIPS/BC557.html)
 
 **Referencias** 
 [Articulo PNP](https://www.electrical4u.com/pnp-transistor/)
