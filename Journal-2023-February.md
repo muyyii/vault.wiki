@@ -19,3 +19,4 @@
 
 #### 23-02-23
 - [Cable IEC c7-c8](https://es.wikipedia.org/wiki/Conector_IEC). Entrada estandarizada de cable de corriente AC que puede servir en los cargadores de Apple.
+- [Todo sobre el 555](https://www.talkingelectronics.com/projects/50%20-%20555%20Circuits/50%20-%20555%20Circuits.html)
