@@ -23,3 +23,4 @@
 
 #### 24-02-23
 - [El oscilador más fácil del mundo - CD40106 - video](https://www.youtube.com/watch?v=P4SwaI09Zxc)
+- [Zettelkasten](https://en.wikipedia.org/wiki/Zettelkasten). Artículo de wikipedia, método de organización de conocimiento que consiste en pequeñas capturas de conocimiento distribuidas en un organizado sistema de notas conectadas entre sí.
