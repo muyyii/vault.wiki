@@ -20,3 +20,6 @@
 #### 23-02-23
 - [Cable IEC c7-c8](https://es.wikipedia.org/wiki/Conector_IEC). Entrada estandarizada de cable de corriente AC que puede servir en los cargadores de Apple.
 - [Todo sobre el 555](https://www.talkingelectronics.com/projects/50%20-%20555%20Circuits/50%20-%20555%20Circuits.html)
+
+#### 24-02-23
+- [El oscilador más fácil del mundo - CD40106 - video](https://www.youtube.com/watch?v=P4SwaI09Zxc)
