@@ -27,6 +27,6 @@
 
 #### 26-02-23
 - [Minecraft en minecraft](https://github.com/sammyuri/minecraft)
-..- [Canal de youtube del pibe](https://www.youtube.com/@sammyuri/videos)
-..- [Video explicativo incompleto](https://www.youtube.com/watch?v=-BP7DhHTU-I)
+  - [Canal de youtube del pibe](https://www.youtube.com/@sammyuri/videos)
+  - [Video explicativo incompleto](https://www.youtube.com/watch?v=-BP7DhHTU-I)
 - [Gramática de la lengua Alemana, Andreu Castell, hueber](https://www.hueber.de/media/36/Probeseiten_GLA_Intro_hes.pdf)
