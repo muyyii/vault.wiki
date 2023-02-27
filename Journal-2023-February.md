@@ -24,3 +24,9 @@
 #### 24-02-23
 - [El oscilador más fácil del mundo - CD40106 - video](https://www.youtube.com/watch?v=P4SwaI09Zxc)
 - [Zettelkasten](https://en.wikipedia.org/wiki/Zettelkasten). Artículo de wikipedia, método de organización de conocimiento que consiste en pequeñas capturas de conocimiento distribuidas en un organizado sistema de notas conectadas entre sí.
+
+#### 26-02-23
+- [Minecraft en minecraft](https://github.com/sammyuri/minecraft)
+* [Canal de youtube del pibe](https://www.youtube.com/@sammyuri/videos)
+* [Video explicativo incompleto](https://www.youtube.com/watch?v=-BP7DhHTU-I)
+- [Gramática de la lengua Alemana](https://www.hueber.de/media/36/Probeseiten_GLA_Intro_hes.pdf)
