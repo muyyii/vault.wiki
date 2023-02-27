@@ -30,3 +30,4 @@
   - [Canal de youtube del pibe](https://www.youtube.com/@sammyuri/videos)
   - [Video explicativo incompleto](https://www.youtube.com/watch?v=-BP7DhHTU-I)
 - [Gramática de la lengua Alemana, Andreu Castell, hueber](https://www.hueber.de/media/36/Probeseiten_GLA_Intro_hes.pdf)
+- [glTF](https://en.wikipedia.org/wiki/GlTF), un tipo de formato de archivos 3D.
