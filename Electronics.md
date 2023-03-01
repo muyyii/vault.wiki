@@ -1,4 +1,7 @@
-### Electronic Thingys
+#### RBPI Pico
+- [Conectarse a la compu con screen](https://subscription.packtpub.com/book/application-development/9781838649951/1/ch01lvl1sec10/using-screen-to-access-the-repl)
+
+#### Electronic Thingys
 
 - [Transistores](https://github.com/muyyii/vault/wiki/Transistors)
 
