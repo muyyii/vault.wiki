@@ -25,3 +25,5 @@
 - [Worlds per minute - articulo del articulo anterior a este](http://worldsperminute.blogspot.com/2012/04/map-generator-algorithms-voronoi.html)
 
 - [Generate Fantasy Maps](http://mewo2.com/notes/terrain/)
+
+- [THIS - terrain generator tutorial](https://www.redblobgames.com/maps/terrain-from-noise/)
