@@ -27,3 +27,7 @@
 - [Generate Fantasy Maps](http://mewo2.com/notes/terrain/)
 
 - [THIS - terrain generator tutorial](https://www.redblobgames.com/maps/terrain-from-noise/)
+
+- [THIS - old school terrain generator archive article](https://web.archive.org/web/20080725070953/http://www.codermind.com/articles/Voxel-terrain-engine-building-the-terrain.html)
+
+- [Blog original que habré leído en aquella época](https://blog.habrador.com/2013/02/how-to-generate-random-terrain.html)
