@@ -23,3 +23,5 @@
 - [AMAZING voronoi terrain generation document](http://www-cs-students.stanford.edu/%7Eamitp/game-programming/polygon-map-generation/). Realmente completo
 
 - [Worlds per minute - articulo del articulo anterior a este](http://worldsperminute.blogspot.com/2012/04/map-generator-algorithms-voronoi.html)
+
+- [Generate Fantasy Maps](http://mewo2.com/notes/terrain/)
