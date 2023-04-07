@@ -19,3 +19,7 @@
 - [Terrain Generation Algos](https://code.google.com/archive/p/fractalterraingeneration/wikis)
 
 - [FLASH terrain generation webpages](http://bruce-lab.blogspot.com/2009/01/terrain-rendering-in-flash.html). Maybe use archive .org investigate this. Cool screenshots
+
+- [AMAZING voronoi terrain generation document](http://www-cs-students.stanford.edu/%7Eamitp/game-programming/polygon-map-generation/). Realmente completo
+
+- [Worlds per minute - articulo del articulo anterior a este](http://worldsperminute.blogspot.com/2012/04/map-generator-algorithms-voronoi.html)
