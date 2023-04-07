@@ -1,3 +1,6 @@
+#### 2-4-23
+- [pyboard.py really useful for pipico](https://docs.micropython.org/en/latest/reference/pyboard.py.html)
+
 #### 7-4-23
 
 - [Voxel-Space (renderer) GitHub reference](https://github.com/s-macke/VoxelSpace)
