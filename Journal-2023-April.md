@@ -1,7 +1,7 @@
 #### 1-4-23
-- [lexaloffle - 3D rasterization forum] (https://www.lexaloffle.com/bbs/?tid=3550)
+- [lexaloffle - 3D rasterization forum](https://www.lexaloffle.com/bbs/?tid=3550)
 
-- [Internet Archive 3D raster article] (https://web.archive.org/web/20220522174705/https://www.scratchapixel.com/lessons/3d-basic-rendering/rasterization-practical-implementation/rasterization-practical-implementation)
+- [Internet Archive 3D raster article](https://web.archive.org/web/20220522174705/https://www.scratchapixel.com/lessons/3d-basic-rendering/rasterization-practical-implementation/rasterization-practical-implementation)
 
 #### 2-4-23
 - [pyboard.py really useful for pipico](https://docs.micropython.org/en/latest/reference/pyboard.py.html)
