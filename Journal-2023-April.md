@@ -31,3 +31,9 @@
 - [THIS - old school terrain generator archive article](https://web.archive.org/web/20080725070953/http://www.codermind.com/articles/Voxel-terrain-engine-building-the-terrain.html)
 
 - [Blog original que habré leído en aquella época](https://blog.habrador.com/2013/02/how-to-generate-random-terrain.html)
+
+#### 18-4-23
+
+- [3D perspective - green dots - The Coder Player](https://thecodeplayer.com/walkthrough/3d-perspective-projection-canvas-javascript), lo que tanto quería. Me costó buscarlo.
+- [Blog original que habré leído en aquella época, está vez correcto](https://gamedevelopment.tutsplus.com/tutorials/generate-random-cave-levels-using-cellular-automata--gamedev-9664)
+- [Blog - how to generate random terrain](https://blog.habrador.com/2013/02/how-to-generate-random-terrain.html)
