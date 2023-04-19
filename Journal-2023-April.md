@@ -37,3 +37,6 @@
 - [3D perspective - green dots - The Coder Player](https://thecodeplayer.com/walkthrough/3d-perspective-projection-canvas-javascript), lo que tanto quería. Me costó buscarlo.
 - [Blog original que habré leído en aquella época, está vez correcto](https://gamedevelopment.tutsplus.com/tutorials/generate-random-cave-levels-using-cellular-automata--gamedev-9664)
 - [Blog - how to generate random terrain](https://blog.habrador.com/2013/02/how-to-generate-random-terrain.html)
+
+#### 19-4-23
+- [MarkovJunior - a thing kind of WFC algo](https://github.com/mxgmn/MarkovJunior)
