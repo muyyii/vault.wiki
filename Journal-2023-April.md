@@ -43,3 +43,8 @@
 - [HTML EDITOR](https://codepen.io/varshithvhegde/pen/BaxBKop)
 - [Html Editor github](https://github.com/Varshithvhegde/htmleditor)
 - [PlayFulJs](http://www.playfuljs.com) otra de las antiguas.
+
+#### 24-4-23
+- [3d tutorial alone in the dark pico8, with code you can stole](https://www.lexaloffle.com/bbs/?tid=3804)
+- [Peter Collingride a molecular biologist and programer ](https://web.archive.org/web/20190718072158/http://www.petercollingridge.appspot.com/about)
+-[Rotating in 3d by that guy above](https://web.archive.org/web/20190718114542/http://petercollingridge.appspot.com/3D-tutorial/rotating-objects)
