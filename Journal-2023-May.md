@@ -10,3 +10,4 @@
 - [Optimizing the Rift](https://web.archive.org/web/20150328234951/http://na.leagueoflegends.com/en/news/game-updates/gameplay/dev-blog-optimizing-rift)
 - [Poppy animation](https://web.archive.org/web/20160205064840/https://euw.leagueoflegends.com/en/news/champions-skins/champion-update/dev-blog-animation-poppy)
 - [Correct Game Loop Example Codepen](https://codepen.io/Gthibaud/details/WXxMdb)
+- [More cool example](https://codepen.io/Gthibaud/pen/WNNozaB?editors=1010)
