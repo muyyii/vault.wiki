@@ -21,6 +21,21 @@
 
 [Journal May](https://github.com/muyyii/vault/wiki/Journal-2023-May)
 
+[Journal June](https://github.com/muyyii/vault/wiki/Journal-2023-June)
+
+[Journal July](https://github.com/muyyii/vault/wiki/Journal-2023-July)
+
+[Journal August](https://github.com/muyyii/vault/wiki/Journal-2023-August)
+
+[Journal September](https://github.com/muyyii/vault/wiki/Journal-2023-September)
+
+[Journal October](https://github.com/muyyii/vault/wiki/Journal-2023-October)
+
+[Journal November](https://github.com/muyyii/vault/wiki/Journal-2023-November)
+
+[Journal December](https://github.com/muyyii/vault/wiki/Journal-2023-December)
+
+
 ---
 
 ### Misc
