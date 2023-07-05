@@ -3,3 +3,6 @@
 
 ### 4-7-23
 - [Everything about 3d printers](https://www.youtube.com/watch?v=qub5chyIQ0s)
+
+### 5-7-23
+- [Delta time video](https://www.youtube.com/watch?v=yGhfUcPjXuE)
