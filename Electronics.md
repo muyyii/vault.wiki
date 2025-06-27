@@ -15,4 +15,4 @@ https://www.youtube.com/watch?v=iO9D1mUsVw0
 https://www.youtube.com/watch?v=1MHFNhGKTBI
 
 #### Hacking a smart-band microcontroler
--[Hacking-cheap-fitness-tracker](https://rbaron.net/blog/2018/05/27/Hacking-a-cheap-fitness-tracker-bracelet.html)
+- [Hacking-cheap-fitness-tracker](https://rbaron.net/blog/2018/05/27/Hacking-a-cheap-fitness-tracker-bracelet.html)
